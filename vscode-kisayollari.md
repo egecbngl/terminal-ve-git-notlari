@@ -1,0 +1,16 @@
+# VS Code Kısayolları
+
+Windows üzerinde VS Code kullanırken kod yazmayı hızlandıran temel klavye kısayolları.
+
+| Kısayol | Ne İşe Yarar? |
+| :--- | :--- |
+| `Ctrl + S` | Açık olan dosyayı kaydeder. |
+| `Ctrl + K, S` | Açık olan tüm dosyaları kaydeder. |
+| `Ctrl + /` | Seçili satırı yorum satırına çevirir veya yorumdan çıkarır. |
+| `Shift + Alt + F` | Kodun girintilerini ve düzenini otomatik biçimlendirir. |
+| `Ctrl + D` | İmlecin olduğu kelimeyi seçer; tekrar basınca bir sonraki aynı kelimeyi de seçer. |
+| `Alt + ↑ / ↓` | Bulunulan satırı yukarı veya aşağı taşır. |
+| `Shift + Alt + ↑ / ↓` | Bulunulan satırı yukarı veya aşağı kopyalar. |
+| `Ctrl + '` | Entegre terminali açar veya kapatır. |
+| `Ctrl + P` | Proje içinde dosya adına göre hızlı arama yapar. |
+| `Ctrl + B` | Sol taraftaki dosya gezgini (Explorer) panelini açar/kapatır. |
