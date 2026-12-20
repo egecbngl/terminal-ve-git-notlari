@@ -1,0 +1,14 @@
+# Windows Terminal Komutları
+
+Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan temel komutlar.
+
+| Komut | Ne İşe Yarar? |
+| :--- | :--- |
+| `cd klasor-adi` | Belirtilen klasöre geçiş yapar. |
+| `cd ..` | Bir üst klasöre döner. |
+| `dir` (CMD) / `ls` (PowerShell) | Bulunulan klasördeki dosya ve klasörleri listeler. |
+| `mkdir klasor-adi` | Yeni bir klasör oluşturur. |
+| `cls` (CMD) / `clear` (PowerShell) | Terminal ekranını temizler. |
+| `code .` | Bulunulan klasörü VS Code içinde açar. |
+| `del dosya-adi` | Belirtilen dosyayı siler (dikkatli kullanılmalı). |
+| `exit` | Terminal oturumunu kapatır. |
