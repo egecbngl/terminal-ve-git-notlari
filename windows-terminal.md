@@ -12,3 +12,4 @@ Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan
 | `code .` | Bulunulan klasörü VS Code içinde açar. |
 | `del dosya-adi` | Belirtilen dosyayı siler (dikkatli kullanılmalı). |
 | `exit` | Terminal oturumunu kapatır. |
+| `type dosya-adi` (CMD) / `cat dosya-adi` (PowerShell) | Bir dosyanın içeriğini terminale yazdırır. |
