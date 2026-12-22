@@ -12,3 +12,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git pull` | GitHub'daki güncel değişiklikleri bilgisayara çeker. |
 | `git log` | Yapılan commit geçmişini listeler. |
 | `git clone <url>` | Uzaktaki bir GitHub reposunu bilgisayara kopyalar. |
+| `git diff` | Henüz `git add` yapılmamış dosyalardaki satır satır değişiklikleri gösterir. |
