@@ -14,3 +14,4 @@ Windows üzerinde VS Code kullanırken kod yazmayı hızlandıran temel klavye k
 | `Ctrl + '` | Entegre terminali açar veya kapatır. |
 | `Ctrl + P` | Proje içinde dosya adına göre hızlı arama yapar. |
 | `Ctrl + B` | Sol taraftaki dosya gezgini (Explorer) panelini açar/kapatır. |
+| `Ctrl + Shift + L` | Dosyada seçili olan kelimenin geçtiği **tüm** yerleri aynı anda seçip düzenlemeni sağlar. |
