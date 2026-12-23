@@ -13,3 +13,4 @@ Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan
 | `del dosya-adi` | Belirtilen dosyayı siler (dikkatli kullanılmalı). |
 | `exit` | Terminal oturumunu kapatır. |
 | `type dosya-adi` (CMD) / `cat dosya-adi` (PowerShell) | Bir dosyanın içeriğini terminale yazdırır. |
+| `ipconfig` | Bilgisayarın ağ bağlantı bilgilerini ve yerel IP adresini gösterir. |
