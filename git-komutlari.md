@@ -13,3 +13,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git log` | Yapılan commit geçmişini listeler. |
 | `git clone <url>` | Uzaktaki bir GitHub reposunu bilgisayara kopyalar. |
 | `git diff` | Henüz `git add` yapılmamış dosyalardaki satır satır değişiklikleri gösterir. |
+| `git stash` | Henüz commit atmadığın geçici değişiklikleri rafa kaldırır ve çalışma alanını temizler. |
