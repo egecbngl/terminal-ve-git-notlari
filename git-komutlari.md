@@ -14,3 +14,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git clone <url>` | Uzaktaki bir GitHub reposunu bilgisayara kopyalar. |
 | `git diff` | Henüz `git add` yapılmamış dosyalardaki satır satır değişiklikleri gösterir. |
 | `git stash` | Henüz commit atmadığın geçici değişiklikleri rafa kaldırır ve çalışma alanını temizler. |
+| `git checkout -b yeni-dal` | Yeni bir dal (branch) oluşturur ve doğrudan o dala geçiş yapar. |
