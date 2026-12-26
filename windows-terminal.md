@@ -16,3 +16,4 @@ Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan
 | `ipconfig` | Bilgisayarın ağ bağlantı bilgilerini ve yerel IP adresini gösterir. |
 | `ping site-adi.com` | Bir sunucuya bağlantıyı test eder ve gecikme süresini gösterir. |
 | `tree` | Bulunulan klasörün alt klasör yapısını ağaç şeklinde ekrana çizer. |
+| `tasklist` | Bilgisayarda o an çalışan tüm işlemleri ve PID numaralarını listeler. |
