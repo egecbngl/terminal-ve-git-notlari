@@ -16,3 +16,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git stash` | Henüz commit atmadığın geçici değişiklikleri rafa kaldırır ve çalışma alanını temizler. |
 | `git checkout -b yeni-dal` | Yeni bir dal (branch) oluşturur ve doğrudan o dala geçiş yapar. |
 | `git merge dal-adi` | Belirtilen daldaki (branch) değişiklikleri bulunduğun aktif dala birleştirir. |
+| `git reset HEAD dosya-adi` | `git add` ile hazırlık (stage) alanına aldığın bir dosyayı geri çıkarır, değişikliklerin silinmez. |
