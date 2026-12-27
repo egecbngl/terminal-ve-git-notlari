@@ -17,3 +17,4 @@ Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan
 | `ping site-adi.com` | Bir sunucuya bağlantıyı test eder ve gecikme süresini gösterir. |
 | `tree` | Bulunulan klasörün alt klasör yapısını ağaç şeklinde ekrana çizer. |
 | `tasklist` | Bilgisayarda o an çalışan tüm işlemleri ve PID numaralarını listeler. |
+| `cls` (CMD) / `clear` (PowerShell) | Terminal ekranındaki tüm eski çıktıları temizler. |
