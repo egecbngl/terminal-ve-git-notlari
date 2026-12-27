@@ -19,3 +19,4 @@ Windows üzerinde VS Code kullanırken kod yazmayı hızlandıran temel klavye k
 | `F2` | Seçili değişkenin veya fonksiyonun adını geçtiği tüm yerlerde tek seferde değiştirir (Rename Symbol). |
 | `Ctrl + G` | Belirtilen satır numarasına hızlıca atlamayı sağlar. |
 | `Ctrl + Shift + P` | Komut Paleti'ni (Command Palette) açar; tüm VS Code komutlarına ve ayarlarına klavyeden hızlıca ulaşmanı sağlar. |
+| `Alt + Yukarı/Aşağı Ok` | İmlecin bulunduğu satırı (veya seçili bloğu) yukarı ya da aşağı taşır. |
