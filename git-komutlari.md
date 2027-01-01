@@ -19,3 +19,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git reset HEAD dosya-adi` | `git add` ile hazırlık (stage) alanına aldığın bir dosyayı geri çıkarır, değişikliklerin silinmez. |
 | `git log --oneline` | Commit geçmişini her commit tek bir satırda olacak şekilde özet halinde listeler. |
 | `git stash` | Henüz commit'lemediğin geçici değişiklikleri rafa kaldırıp çalışma dizinini temizler (geri almak için `git stash pop`). |
+| `git diff` | Henüz `git add` ile sahneye almadığın değişiklikleri satır satır karşılaştırarak gösterir. |
