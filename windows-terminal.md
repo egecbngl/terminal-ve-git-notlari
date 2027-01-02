@@ -20,3 +20,4 @@ Windows Komut İstemi (CMD) ve PowerShell'de günlük olarak en çok kullanılan
 | `cls` (CMD) / `clear` (PowerShell) | Terminal ekranındaki tüm eski çıktıları temizler. |
 | `ipconfig` | Bilgisayarının IP adresi ve ağ bağlantısı bilgilerini görüntüler. |
 | `mkdir klasor-adi` | Bulunduğun dizinde yeni bir klasör oluşturur. |
+| `cd ..` | Bulunduğun klasörden bir üst klasöre çıkmanı sağlar. |
