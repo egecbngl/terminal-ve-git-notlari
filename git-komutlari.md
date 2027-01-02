@@ -20,3 +20,4 @@ Günlük kullanımda en çok işime yarayan temel Git komutları ve görevleri.
 | `git log --oneline` | Commit geçmişini her commit tek bir satırda olacak şekilde özet halinde listeler. |
 | `git stash` | Henüz commit'lemediğin geçici değişiklikleri rafa kaldırıp çalışma dizinini temizler (geri almak için `git stash pop`). |
 | `git diff` | Henüz `git add` ile sahneye almadığın değişiklikleri satır satır karşılaştırarak gösterir. |
+| `git status` | Çalışma dizinindeki ve hazırlık (stage) alanındaki değişmiş veya takip edilmeyen dosyaları gösterir. |
