@@ -22,3 +22,4 @@ Windows üzerinde VS Code kullanırken kod yazmayı hızlandıran temel klavye k
 | `Alt + Yukarı/Aşağı Ok` | İmlecin bulunduğu satırı (veya seçili bloğu) yukarı ya da aşağı taşır. |
 | `Ctrl + Shift + L` | Seçili kelimenin dosyada geçtiği tüm yerleri aynı anda seçip çoklu imleçle düzenlemeni sağlar. |
 | `Ctrl + Shift + K` | İmlecin bulunduğu satırın tamamını tek seferde siler. |
+| `Ctrl + /` | Seçili satırı veya imlecin bulunduğu satırı tek seferde yorum satırına alır / çıkarır. |
